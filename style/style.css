@@ -178,6 +178,9 @@
     display: flex;
     flex-direction: inherit;
   }
+  header .nav-meny .nav-meny__bar .nav-meny__bar--inems {
+    cursor: pointer;
+  }
   .main__box {
     display: flex;
     padding: 0 30px;

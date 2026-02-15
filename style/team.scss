@@ -205,6 +205,10 @@ header {
         .nav-meny__bar {
             display: flex;
             flex-direction: inherit;
+
+             .nav-meny__bar--inems {
+                cursor: pointer;
+            }
         }
        }
 }
